@@ -1,0 +1,74 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.myHeroPage {
+    background-image: linear-gradient(rgba(63, 63, 63, 0.763), rgba(63, 63, 63, 0.463)), url("./images/compute.jpg");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 100vw;
+    height: 100vh;
+    color: white;
+    text-align: center;
+}
+
+.myHeroPage h1 {
+    font-size: 64px;
+    padding-top: 15%;
+    
+} 
+
+.today {
+    font-size: 24px;
+    color: white;
+}
+
+.myHeroPage button {
+    background-color: #958875;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    padding: 12px 20px;
+    font-size: 30px;
+    font-weight: 600;
+    margin-top: 15px;
+}
+
+#myShadow {
+    padding: 20px 40px;
+    background-color: red;
+}
+
+#shadow {
+    /* background-color: rgba(75, 255, 30, 0.5); */
+    background-color: #ffffff;
+    padding: 40px;
+    box-shadow: 2px 2px 10px gray;
+}
+
+p {
+    color: blue;
+}
+
+/* .para {
+    color: yellowgreen;
+} */
+
+#graphs {
+    color: rebeccapurple;
+    font-size: 40px;
+    font-weight: 600;
+    font-style: oblique;
+    /* text-decoration: overline underline line-through dotted;
+     */
+    line-height: 50px;
+    letter-spacing: 3px;
+    word-spacing: 20px;
+    text-transform: uppercase;
+    text-indent: 90px;
+    text-shadow: 1px 1px 5px red;
+}

@@ -1,0 +1,186 @@
+/* Nav Bar */
+
+#NavBar {
+    margin-top: 20px;
+    position: sticky;
+    top: 0;
+    background-color: #aaa;
+    margin-left: 15px;
+    margin-right: 20px;
+    /* border: solid 2px red; */
+    /* width: 50px;  */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.class {
+    text-align: center;
+}
+
+.class a {
+    text-decoration: none;
+    color: black; 
+    font-size: 20px;
+    margin: 10px;
+}
+
+.Navbutton {
+    background-color: #E03131;
+    color: white;
+    border: 0px;
+    padding-left: 18px;
+    padding-right: 18px;
+    padding-top: 11px;
+    padding-bottom: 11px;
+}
+
+#AfterNavBar {
+    margin-top: 100px;
+    /* padding-left: 300px; */
+    /* padding-right: 400px; */
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+h1 {
+    font-size: 42px;
+    font-weight: 600;
+    margin-bottom: 20px;
+    width: 700px;
+}
+
+/* h2 */
+h2 {
+    font-size: 25px;
+    font-weight: 600;
+    margin-bottom: 0px
+}
+
+#signup {
+    font-size: 35px;
+}
+
+
+/* Paragraph */
+p {
+    font-size: 18px;
+    margin-top: 10px;
+    margin-bottom: 7px;
+}
+
+#p1 {
+    font-size: 23px;
+    margin-top: 0px;
+    line-height: 33px;
+}
+
+#thoughtbot {
+    color: #E03131;
+    text-decoration: underline;
+}
+
+#ChadPytel {
+    color: #E03131;
+}
+
+/* hr */
+hr {
+    width: 770px;
+    margin-top: 30px;
+}
+
+/* Buttons */
+#Buttonsection {
+    margin-top: 35px;
+    margin-bottom: 45px;
+}
+
+/* All buttons */
+button {
+    /* border and color */
+    border-radius: 20px;
+    background-color: white;
+    color: black;
+
+    /* padding */
+    padding-left: 18px;
+    padding-right: 18px;
+    padding-top: 11px;
+    padding-bottom: 11px;
+    border-width: 1px;
+    background-color: white;
+
+    /* Margin */
+    margin-right: 10px;
+}
+
+/* Special Buttons */
+#specialB {
+    background-color: #E03131;
+    color: white;
+    border: 0px;
+    padding-left: 18px;
+    padding-right: 18px;
+    padding-top: 11px;
+    padding-bottom: 11px;
+}
+
+#specialA {
+    border: 0px;
+    margin-left: -17px;
+    margin-right: -6px;
+    font-size: 11px;
+    font-weight: 700;
+    color: rgb(115, 115, 115);
+}
+
+#signupbutton {
+    background-color: #E03131;
+    color: white;
+    border: 0px;
+    padding-left: 18px;
+    padding-right: 18px;
+    padding-top: 11px;
+    padding-bottom: 11px;
+}
+
+input {
+    width: 75%;
+    padding-top: 11px;
+    padding-bottom: 11px;
+    border-width: 1px;
+    border-color: rgb(186, 185, 185);
+    border-radius: 2px;
+    margin-top: 15px;
+
+}
+
+/* Div */
+#SignUpDiv {
+    background-color: #F0F0F8;
+    margin-top: 60px;
+    margin-right: 10px;
+    padding-top: 5px;
+    padding-left: 30px;
+    padding-right: 50px;
+    padding-bottom: 40px;
+}
+
+#BlogSectioncontinue {
+    margin-top: 50px;
+}
+#foot {
+    display: flex;
+    gap: 250px;
+}
+.feet{
+    justify-content: space-between;
+}
+.last{
+    display: flex;
+    gap: 280px;
+    padding: 20px;
+}
+.las a{
+    margin-right: 9px;
+}
